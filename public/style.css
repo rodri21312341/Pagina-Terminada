@@ -1,0 +1,226 @@
+/* ==========================================
+   1. VARIABLES Y RESET
+   ========================================== */
+:root {
+    --color-primario: #32cc25;    /* Verde Macaco */
+    --color-secundario: #2c3e50;  /* Azul oscuro para lectura */
+    --color-fondo: #e9d417;       /* Amarillo base */
+    --color-detalles: #95b9dd;    /* Celeste para acentos */
+    --color-blanco: #ffffff;      /* Blanco real */
+    --color-texto-oscuro: #1a1a1a; /* Legibilidad */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Times New Roman', Times, serif; 
+    color: var(--color-texto-oscuro);
+    background-color: var(--color-fondo);
+    line-height: 1.6;
+}
+
+/* ==========================================
+   2. ESTRUCTURA BASE (ESCRITORIO)
+   ========================================== */
+
+.header-principal {
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--color-secundario);
+}
+
+.nav-principal ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-principal a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-principal a:hover {
+    color: var(--color-secundario);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand .logo {
+    height: 60px;
+    width: auto;
+    display: block;
+}
+
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 8px;
+    border: 2px solid var(--color-primario);
+    flex: 1;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #6fec48; 
+    margin-bottom: 30px;
+    border-radius: 6px;
+    color: var(--color-texto-oscuro);
+}
+
+/* --- TARJETAS DE MACACOS --- */
+.grupo-servicios {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap; /* Para que bajen en celular */
+}
+
+.tarjeta-servicio {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-detalles);
+    padding: 20px;
+    border-radius: 6px;
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-5px);
+    border-color: var(--color-primario);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.img-servicio {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* --- ENVOLTORIO PARA QUE LOS FORMULARIOS QUEDEN LADO A LADO --- */
+.formularios-wrapper {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.login-box, .contacto {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--color-blanco);
+    border-radius: 8px;
+    border: 1px solid var(--color-detalles);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.login-box h2, .contacto h2 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.login-box p {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;              
+    width: 100%;       
+    margin-top: auto; /* Esto empuja los inputs hacia abajo para alinear los botones */
+}
+
+form input, form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    width: 100%;
+    resize: vertical;
+}
+
+.campo label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form button {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease-in-out; 
+}
+
+form button:hover {
+    transform: scale(1.02);
+    background-color: #2ab51f;
+}
+
+.pie-pagina {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--color-secundario);
+    color: var(--color-blanco);
+    margin-top: auto;
+}
+
+/* ==========================================
+   3. DISEÑO RESPONSIVO (MOBILE)
+   ========================================== */
+@media (max-width: 768px) {
+    .header-principal {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .nav-principal ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .formularios-wrapper {
+        flex-direction: column;
+    }
+}

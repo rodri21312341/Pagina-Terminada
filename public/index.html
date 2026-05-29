@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MacacoSolutions - Panel de Socios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="brand">
+            <img src="macaco-fino.gif" alt="Logo MacacoSolutions" class="logo">
+            <h1>MacacoSolutions</h1>
+        </div>
+        <nav class="nav-principal">
+            <ul>
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/perfil">Mi Perfil</a></li>
+                <li><a href="#">Servicios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        
+        <section class="hero">
+            <h2>Mejoramos el Futuro Digital.</h2>
+            <p>Estructuras Estructuradas y Diseño Profesional.</p>
+        </section>
+
+        <section class="grupo-servicios">
+            <div class="tarjeta-servicio">
+                <img src="macaco metrallera.jpg" alt="Seguridad" class="img-servicio">
+                <h4>Ciberseguridad</h4>
+                <p>Protegemos tus datos a lo maldito.</p>
+            </div>
+            <div class="tarjeta-servicio">
+                <img src="macaco1.jpg" alt="Desarrollo" class="img-servicio">
+                <h4>Desarrollo Web</h4>
+                <p>Páginas web más rápidas.</p>
+            </div>
+            <div class="tarjeta-servicio">
+                <img src="monito pu.jpg" alt="Soporte" class="img-servicio">
+                <h4>Soporte Técnico</h4>
+                <p>Te apañamos 24/7 sin falta.</p>
+            </div>
+        </section>
+
+        <div class="formularios-wrapper">
+            
+            <section class="login-box">
+                <h2>Acceso de Socios</h2>
+                <p>Ingresa tus credenciales para entrar al panel.</p>
+                
+                <form action="/login" method="POST" class="formulario-login">
+                    <div class="campo">
+                        <label for="usuario">Usuario:</label>
+                        <input type="text" name="usuario" id="usuario" placeholder="Ej: admin" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="clave">Contraseña:</label>
+                        <input type="password" name="clave" id="clave" placeholder="••••••••" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-login">Entrar al Sistema</button>
+                </form>
+            </section>
+
+            <section class="contacto">
+                <h2>Registro de Ideas</h2>
+                <p>Ingresa tu propuesta de innovación.</p>
+                
+                <form action="/registrar-idea" method="POST" class="formulario-contacto">
+                    <div class="campo">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" name="nombre" id="nombre" placeholder="Ej: Byron" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo Electrónico:</label>
+                        <input type="email" name="correo" id="correo" placeholder="Ej: byron@macaco.cl" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="departamento">Departamento:</label>
+                        <input type="text" name="departamento" id="departamento" placeholder="Ej: Informática" required>
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="idea">Tu Idea:</label>
+                        <textarea name="idea" id="idea" placeholder="Describe tu idea (mínimo 20 caracteres)" rows="3" required></textarea>
+                    </div>
+                    
+                    <button type="submit">Enviar Propuesta</button>
+                </form>
+            </section>
+        </div>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 MacacoSolutions. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
